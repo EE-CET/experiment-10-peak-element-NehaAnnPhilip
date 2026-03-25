@@ -1,7 +1,24 @@
+
+import java.util.Scanner;
+
 public class PeakElement {
     
-        // TODO: Read n
-        // TODO: Read the array elements
-        // TODO: Find the first peak element and print its index
+    public static double sine(double angle) {
+        return Math.sin(Math.toRadians(angle));
+    }
     
+    public static double cosine(double angle) {
+        return Math.cos(Math.toRadians(angle));
+    }
+    
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        double angle = sc.nextDouble();
+        
+        System.out.println("Sine: " + sine(angle));
+        System.out.println("Cosine: " + cosine(angle));
+        
+        sc.close();
+    }
 }
